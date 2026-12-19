@@ -359,6 +359,9 @@ section { position: relative; z-index: 1; }
   margin-bottom: 0.75rem;
 }
 .project-card p { color: #94a3b8; font-size: 0.9rem; margin-bottom: 1.25rem; }
+.project-links { margin: 1.1rem 0 0 !important; }
+.project-links a { color: var(--accent); text-decoration: none; font-family: 'DM Mono', monospace; font-size: .78rem; }
+.project-links a:hover { text-decoration: underline; }
 .project-tags { display: flex; gap: 0.5rem; flex-wrap: wrap; }
 .tag {
   font-family: 'DM Mono', monospace;
@@ -569,6 +572,7 @@ footer {
     <li><a href="#home">Home</a></li>
     <li><a href="#about">About</a></li>
     <li><a href="#skills">Skills</a></li>
+    <li><a href="#experience">Experience</a></li>
     <li><a href="#projects">Projects</a></li>
     <li><a href="#education">Education</a></li>
     <li><a href="#contact">Contact</a></li>
@@ -597,7 +601,7 @@ footer {
       </div>
       <div class="hero-stats fade-up delay-5">
         <div>
-          <div class="stat-num">3+</div>
+          <div class="stat-num">5</div>
           <div class="stat-label">Projects Built</div>
         </div>
         <div>
@@ -641,7 +645,7 @@ footer {
       </div>
       <div class="about-card">
         <h3>📍 Location & Contact</h3>
-        <p>Based in Pollachi, Tamil Nadu. Open to remote opportunities and relocation. Reach me at rmbharathi521@gmail.com or +91 9715708383.</p>
+        <p>Based in Coimbatore, Tamil Nadu. Open to remote opportunities and relocation. Reach me at rmbharathi521@gmail.com or +91 9715708383.</p>
       </div>
     </div>
   </div>
@@ -661,10 +665,35 @@ footer {
       <div class="skill-pill"><div class="skill-icon-lg">🌐</div><div class="skill-name">HTML / CSS</div></div>
       <div class="skill-pill"><div class="skill-icon-lg">⚡</div><div class="skill-name">JavaScript</div></div>
       <div class="skill-pill"><div class="skill-icon-lg">🔥</div><div class="skill-name">Flask</div></div>
+      <div class="skill-pill"><div class="skill-icon-lg">🌱</div><div class="skill-name">Django</div></div>
+      <div class="skill-pill"><div class="skill-icon-lg">🔗</div><div class="skill-name">REST APIs</div></div>
+      <div class="skill-pill"><div class="skill-icon-lg">🧩</div><div class="skill-name">SQLAlchemy</div></div>
+      <div class="skill-pill"><div class="skill-icon-lg">🐘</div><div class="skill-name">PostgreSQL</div></div>
       <div class="skill-pill"><div class="skill-icon-lg">🔧</div><div class="skill-name">Git</div></div>
       <div class="skill-pill"><div class="skill-icon-lg">📡</div><div class="skill-name">ESP32</div></div>
       <div class="skill-pill"><div class="skill-icon-lg">🔌</div><div class="skill-name">Sensors / IoT</div></div>
       <div class="skill-pill"><div class="skill-icon-lg">☁️</div><div class="skill-name">AWS</div></div>
+    </div>
+  </div>
+</section>
+
+
+<!-- PROFESSIONAL EXPERIENCE -->
+<section id="experience" style="background: rgba(0,229,255,0.02); border-top:1px solid var(--border); border-bottom:1px solid var(--border);">
+  <div class="section-wrap">
+    <div class="section-label">Professional journey</div>
+    <h2 class="section-title">Professional <em>Experience</em></h2>
+    <div class="edu-timeline">
+      <div class="edu-item">
+        <div class="edu-degree">Software Development Engineer</div>
+        <div class="edu-school">Infobase Publishing India Private Limited</div>
+        <div class="edu-year">07 July 2025 – 30 October 2026 · Python, Flask, Django, REST APIs</div>
+        <ul style="margin:1rem 0 0 1.2rem;color:#94a3b8;font-size:.93rem;">
+          <li>Worked on Python backend development using Flask and Django.</li>
+          <li>Contributed to the development and integration of REST APIs.</li>
+          <li>Worked on server-side application logic and refined backend functionality.</li>
+        </ul>
+      </div>
     </div>
   </div>
 </section>
@@ -677,27 +706,38 @@ footer {
     <div class="projects-grid">
       <div class="project-card" style="--grad: linear-gradient(90deg, #00e5ff, #7c3aed);">
         <div class="project-num">01 / PROJECT</div>
-        <h3>Banking Chatbot using NLP</h3>
-        <p>Domain-specific chatbot capable of answering banking-related queries using custom-trained NLP and neural networks. Trained entirely from scratch to understand financial intent.</p>
-        <div class="project-tags">
-          <span class="tag">Python</span><span class="tag">NLP</span><span class="tag">Neural Networks</span><span class="tag">Flask</span>
-        </div>
+        <h3>Banking Chatbot – NLP Intent Classification</h3>
+        <p>Built an NLP chatbot to classify customer questions across 50+ banking intent categories, with text preprocessing, feature extraction, model evaluation and a Flask REST API.</p>
+        <div class="project-tags"><span class="tag">Python</span><span class="tag">NLTK</span><span class="tag">Scikit-learn</span><span class="tag">Flask</span><span class="tag">REST API</span></div>
+        <p class="project-links"><a href="https://github.com/red-444" target="_blank" rel="noopener noreferrer">↗ GitHub profile</a></p>
       </div>
       <div class="project-card" style="--grad: linear-gradient(90deg, #7c3aed, #ec4899);">
         <div class="project-num">02 / PROJECT</div>
         <h3>Worker Attendance App</h3>
-        <p>Mobile attendance application using image recognition and GPS location validation to ensure accurate, tamper-proof check-ins for field workers.</p>
-        <div class="project-tags">
-          <span class="tag">Python</span><span class="tag">Computer Vision</span><span class="tag">GPS</span><span class="tag">Mobile</span>
-        </div>
+        <p>Developed a mobile attendance application using Flutter and Firebase, with authentication, location validation and camera-based attendance workflows.</p>
+        <div class="project-tags"><span class="tag">Flutter</span><span class="tag">Firebase</span><span class="tag">Geolocation</span><span class="tag">Camera</span></div>
+        <p class="project-links"><a href="https://github.com/red-444" target="_blank" rel="noopener noreferrer">↗ GitHub profile</a></p>
       </div>
       <div class="project-card" style="--grad: linear-gradient(90deg, #f59e0b, #ef4444);">
         <div class="project-num">03 / PROJECT</div>
-        <h3>Smart Security Surveillance</h3>
-        <p>ESP32-based IoT system using PIR and sound sensors that detects intrusions and sends instant Telegram alert notifications with real-time updates.</p>
-        <div class="project-tags">
-          <span class="tag">ESP32</span><span class="tag">IoT</span><span class="tag">PIR Sensor</span><span class="tag">Telegram API</span>
-        </div>
+        <h3>Smart Security Surveillance System</h3>
+        <p>Developed an ESP32-based IoT security system using motion and sound sensors to detect activity and send Telegram notifications when sensor events occur.</p>
+        <div class="project-tags"><span class="tag">ESP32</span><span class="tag">PIR Sensor</span><span class="tag">Sound Sensor</span><span class="tag">Telegram Bot API</span></div>
+        <p class="project-links"><a href="https://github.com/red-444" target="_blank" rel="noopener noreferrer">↗ GitHub profile</a></p>
+      </div>
+      <div class="project-card" style="--grad: linear-gradient(90deg, #10b981, #00e5ff);">
+        <div class="project-num">04 / PROJECT</div>
+        <h3>E-Commerce Platform – Full-Stack Application</h3>
+        <p>Developed a full-stack e-commerce application with user authentication, product listings, cart and order management, relational database models and REST API functionality.</p>
+        <div class="project-tags"><span class="tag">Python</span><span class="tag">Flask</span><span class="tag">PostgreSQL</span><span class="tag">SQLAlchemy</span><span class="tag">JavaScript</span></div>
+        <p class="project-links"><a href="https://github.com/red-444/e_commerce" target="_blank" rel="noopener noreferrer">↗ View project on GitHub</a></p>
+      </div>
+      <div class="project-card" style="--grad: linear-gradient(90deg, #14b8a6, #84cc16);">
+        <div class="project-num">05 / PROJECT</div>
+        <h3>Sri Amman Engineering Works – Company Website</h3>
+        <p>Developed a responsive business website for an engineering company, presenting company information and services through a modern, mobile-friendly interface. Built with a Python Flask backend and deployed as a live web application.</p>
+        <div class="project-tags"><span class="tag">Python</span><span class="tag">Flask</span><span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">JavaScript</span><span class="tag">Render</span></div>
+        <p class="project-links"><a href="https://www.sriammanenergy.com/" target="_blank" rel="noopener noreferrer">↗ Visit live website</a> &nbsp; <a href="https://github.com/red-444" target="_blank" rel="noopener noreferrer">↗ GitHub profile</a></p>
       </div>
     </div>
   </div>
@@ -784,7 +824,7 @@ footer {
           <div class="contact-ico">📍</div>
           <div>
             <div class="contact-label">Location</div>
-            <div class="contact-val">Pollachi, Tamil Nadu</div>
+            <div class="contact-val">Coimbatore, Tamil Nadu</div>
           </div>
         </a>
       </div>
@@ -801,7 +841,7 @@ footer {
 </section>
 
 <footer>
-  <p>© 2025 Sivabharathi M · Built with passion · AI/ML Developer · Pollachi, Tamil Nadu</p>
+  <p>© 2025 Sivabharathi M · Built with passion · AI/ML Developer · Coimbatore, Tamil Nadu</p>
 </footer>
 
 <script>
